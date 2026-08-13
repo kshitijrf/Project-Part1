@@ -1,0 +1,53 @@
+Task 4 – Port Scanning and Service Enumeration
+
+Target Host:
+192.168.56.11 (Metasploitable2)
+
+Command 1 - SYN Scan
+
+sudo nmap -sS -p1-1024 192.168.56.11 -oN syn_scan_meta.txt
+
+Flag Justification:
+
+-sS
+Performs a TCP SYN (half-open) scan.
+
+-p1-1024
+Scans TCP ports 1 through 1024.
+
+-oN
+Saves scan results in normal text format.
+
+Why SYN Scan is Stealthier than TCP Connect Scan:
+
+A SYN scan sends a SYN packet and waits for a SYN/ACK response from the target. The connection is not fully established because the final ACK packet is not sent.
+
+A TCP Connect scan completes the full TCP three-way handshake:
+
+SYN → SYN/ACK → ACK
+
+Because the connection is not completed during a SYN scan, it generates fewer logs and is generally considered stealthier than a TCP Connect scan.
+
+Command 2 - Service Version Detection
+
+sudo nmap -sV 192.168.56.11 -oN service_scan_meta.txt
+
+Purpose:
+
+Identifies software and version information running on open ports.
+
+Command 3 - OS Fingerprinting
+
+sudo nmap -O 192.168.56.11 -oN os_scan_meta.txt
+
+Purpose:
+
+Identifies the operating system of the target host.
+
+Operating System Identified:
+
+Linux 2.6.x
+
+OS Details:
+
+Linux 2.6.9 - 2.6.33

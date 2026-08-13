@@ -1,0 +1,18 @@
+
+; <<>> DiG 9.20.26-1-Debian <<>> axfr @192.168.56.12 lab.local
+; (1 server found)
+;; global options: +cmd
+lab.local.		604800	IN	SOA	ns1.lab.local. admin.lab.local. 2 604800 86400 2419200 604800
+lab.local.		604800	IN	TXT	"Cybersecurity Lab DNS Server"
+lab.local.		604800	IN	NS	ns1.lab.local.
+lab.local.		604800	IN	MX	10 mail.lab.local.
+ftp.lab.local.		604800	IN	CNAME	www.lab.local.
+mail.lab.local.		604800	IN	A	192.168.56.12
+ns1.lab.local.		604800	IN	A	192.168.56.12
+www.lab.local.		604800	IN	A	192.168.56.12
+lab.local.		604800	IN	SOA	ns1.lab.local. admin.lab.local. 2 604800 86400 2419200 604800
+;; Query time: 0 msec
+;; SERVER: 192.168.56.12#53(192.168.56.12) (TCP)
+;; WHEN: Wed Aug 12 10:57:32 EDT 2026
+;; XFR size: 9 records (messages 1, bytes 294)
+

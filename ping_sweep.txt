@@ -1,0 +1,16 @@
+# Nmap 7.99 scan initiated Wed Aug 12 09:44:45 2026 as: /usr/lib/nmap/nmap -sn -T4 -oN ping_sweep.txt 192.168.56.0/24
+Nmap scan report for 192.168.56.1
+Host is up (0.0031s latency).
+MAC Address: 00:50:56:C0:00:01 (VMware)
+Nmap scan report for 192.168.56.10
+Host is up (0.0020s latency).
+MAC Address: 00:0C:29:74:1A:24 (VMware)
+Nmap scan report for 192.168.56.11
+Host is up (0.0012s latency).
+MAC Address: 00:0C:29:FA:DD:2A (VMware)
+Nmap scan report for 192.168.56.200
+Host is up (0.00074s latency).
+MAC Address: 00:50:56:E2:5B:4D (VMware)
+Nmap scan report for 192.168.56.12
+Host is up.
+# Nmap done at Wed Aug 12 09:44:52 2026 -- 256 IP addresses (5 hosts up) scanned in 7.21 seconds

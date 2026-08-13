@@ -1,0 +1,165 @@
+
+; <<>> DiG 9.20.23-1-Debian <<>> microsoft.com A
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 17429
+;; flags: qr rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; MBZ: 0x0005, udp: 1280
+;; QUESTION SECTION:
+;microsoft.com.			IN	A
+
+;; ANSWER SECTION:
+microsoft.com.		5	IN	A	13.107.246.68
+microsoft.com.		5	IN	A	13.107.213.68
+
+;; Query time: 2238 msec
+;; SERVER: 192.168.100.2#53(192.168.100.2) (UDP)
+;; WHEN: Wed Aug 12 09:11:29 EDT 2026
+;; MSG SIZE  rcvd: 74
+
+
+; <<>> DiG 9.20.23-1-Debian <<>> microsoft.com MX
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 5566
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; MBZ: 0x0005, udp: 1280
+;; QUESTION SECTION:
+;microsoft.com.			IN	MX
+
+;; ANSWER SECTION:
+microsoft.com.		5	IN	MX	10 microsoft-com.mail.protection.outlook.com.
+
+;; Query time: 28 msec
+;; SERVER: 192.168.100.2#53(192.168.100.2) (UDP)
+;; WHEN: Wed Aug 12 09:11:41 EDT 2026
+;; MSG SIZE  rcvd: 96
+
+
+; <<>> DiG 9.20.23-1-Debian <<>> microsoft.com NS
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 32498
+;; flags: qr rd ra; QUERY: 1, ANSWER: 4, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; MBZ: 0x0005, udp: 1280
+;; QUESTION SECTION:
+;microsoft.com.			IN	NS
+
+;; ANSWER SECTION:
+microsoft.com.		5	IN	NS	ns3-39.azure-dns.org.
+microsoft.com.		5	IN	NS	ns4-39.azure-dns.info.
+microsoft.com.		5	IN	NS	ns1-39.azure-dns.com.
+microsoft.com.		5	IN	NS	ns2-39.azure-dns.net.
+
+;; Query time: 15 msec
+;; SERVER: 192.168.100.2#53(192.168.100.2) (UDP)
+;; WHEN: Wed Aug 12 09:12:21 EDT 2026
+;; MSG SIZE  rcvd: 176
+
+;; Truncated, retrying in TCP mode.
+
+; <<>> DiG 9.20.23-1-Debian <<>> microsoft.com TXT
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 59171
+;; flags: qr rd ra; QUERY: 1, ANSWER: 61, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1280
+;; QUESTION SECTION:
+;microsoft.com.			IN	TXT
+
+;; ANSWER SECTION:
+microsoft.com.		3600	IN	TXT	"dobtdihqagnr18hea8uv1h1mvq"
+microsoft.com.		3600	IN	TXT	"atlassian-domain-verification=Sn5AwyIdVgkaRaJA/IKj7ZFMnWeCBnppa9bXGLuJvsakRHH4lYoBxS8g7GVlud9M"
+microsoft.com.		3600	IN	TXT	"v=MCPv1; k=ecdsap384; p=A8a5Z0fMroXSzLT+NXb33SxWJZ7UTZdFO3qcknLCGeGpLOLeFpxT4YamxRLfZKUaHg=="
+microsoft.com.		3600	IN	TXT	"openai-domain-verification=dv-sFtCvKOlWoe31gpoSvs7cqsP"
+microsoft.com.		3600	IN	TXT	"v=MCPv1; k=ecdsap384; p=AorzdBrk9vGOZL9e5z5QMIwNhati9xM/jjeNpBQkzfdZ6nhG6KQTaVQRBr06xvTvIg=="
+microsoft.com.		3600	IN	TXT	"hpe-greenlake-domain-verification=495143304a3330533363357a57684f6335556f316f55654675523541464d3954"
+microsoft.com.		3600	IN	TXT	"v=MCPv1; k=ecdsap384; p=AzTrmHtbRqr8G+xzm+T4LvNfN5678x6/tlK7kC2enHfH73WkH6AHXsQeXog0+RVjlg=="
+microsoft.com.		3600	IN	TXT	"d365mktkey=3uc1cf82cpv750lzk70v9bvf2"
+microsoft.com.		3600	IN	TXT	"facebook-domain-verification=fwzwhbbzwmg5fzgotc2go51olc3566"
+microsoft.com.		3600	IN	TXT	"google-site-verification=pjPOauSPcrfXOZS9jnPPa5axowcHGCDAl1_86dCqFpk"
+microsoft.com.		3600	IN	TXT	"fg2t0gov9424p2tdcuo94goe9j"
+microsoft.com.		3600	IN	TXT	"t7sebee51jrj7vm932k531hipa"
+microsoft.com.		3600	IN	TXT	"google-site-verification=M--CVfn_YwsV-2FGbCp_HFaEj23BmT0cTF4l8hXgpvM"
+microsoft.com.		3600	IN	TXT	"google-site-verification=GfDnTUdATPsK1230J0mXbfsYw-3A9BVMVaKSd4DcKgI"
+microsoft.com.		3600	IN	TXT	"d365mktkey=SxDf1EZxLvMwx6eEZUxzjFFgHoapF8DvtWEUjwq7ZTwx"
+microsoft.com.		3600	IN	TXT	"hubspot-developer-verification=OTQ5NGIwYWEtODNmZi00YWE1LTkyNmQtNDhjMDMxY2JjNDAx"
+microsoft.com.		3600	IN	TXT	"d365mktkey=QDa792dLCZhvaAOOCe2Hz6WTzmTssOp1snABhxWibhMx"
+microsoft.com.		3600	IN	TXT	"d365mktkey=6358r1b7e13hox60tl1uagv14"
+microsoft.com.		3600	IN	TXT	"google-site-verification=uFg3wr5PWsK8lV029RoXXBBUW0_E6qf1WEWVHhetkOY"
+microsoft.com.		3600	IN	TXT	"docusign=d5a3737c-c23c-4bd0-9095-d2ff621f2840"
+microsoft.com.		3600	IN	TXT	"d365mktkey=j2qHWq9BHdaa3ZXZH8x64daJZxEWsFa0dxDeilxDoYYx"
+microsoft.com.		3600	IN	TXT	"atlassian-domain-verification=xvoaqRfxSg3PnlVnR4xCSOlKyw1Aln0MMxRiKXnwWroFG7vI76TUC8xYb03MwMXv"
+microsoft.com.		3600	IN	TXT	"workplace-domain-verification=lK0QDLk73xymCYMKUXNpfKAT8TY5Mx"
+microsoft.com.		3600	IN	TXT	"google-site-verification=uhh5_jbxpcQgnb-A7gDIjlrr5Ef34lA2t2_BAveYpnk"
+microsoft.com.		3600	IN	TXT	"MS=ms79629062"
+microsoft.com.		3600	IN	TXT	"d365mktkey=3l6dste9txazu0Qd2zu4135PUB4E35txLxyzJxjkPbsx"
+microsoft.com.		3600	IN	TXT	"d365mktkey=wbU64GRacxVEQxwcLSQnx0zisXLYzgUbfvsufIqO9ZUx"
+microsoft.com.		3600	IN	TXT	"linear-domain-verification=iuq6saifcnbe"
+microsoft.com.		3600	IN	TXT	"d365mktkey=ZGFU0tlXPekPusNHPo5QQQWpVf0gic0xpuKroNy3NQEx"
+microsoft.com.		3600	IN	TXT	"d365mktkey=JlXV17lfZjyvWxNje1qiP390ACSKzTxo5mGqZ3V2BmYx"
+microsoft.com.		3600	IN	TXT	"google-site-verification=mEAmcTy1e8jIB9W6ENPk2GDg9hjuNytQQRGlK0hPm0c"
+microsoft.com.		3600	IN	TXT	"d365mktkey=PNcDqkW71x8VOUhcE96aGM4l5PYX1gnlRl6ieXUl5eMx"
+microsoft.com.		3600	IN	TXT	"d365mktkey=Fu49WtSTeClkHtK7S14227RIVpGwwGrzEsO6RVs1I2Ax"
+microsoft.com.		3600	IN	TXT	"ms-domain-verification=25524f4b-1476-489c-a086-30f4c5016ecc"
+microsoft.com.		3600	IN	TXT	"ms-domain-verification=1c4e4677-e58f-4117-8d61-e5b2810388c2"
+microsoft.com.		3600	IN	TXT	"mixpanel-domain-verify=5803bc4c-5bb6-4ce1-8076-753800097373"
+microsoft.com.		3600	IN	TXT	"sitecore-domain-verification=1d46cb5467624e33a408d14324874088"
+microsoft.com.		3600	IN	TXT	"ms-domain-verification=478640ad-6524-43d5-86c4-a914804b9e93"
+microsoft.com.		3600	IN	TXT	"ms-domain-verification=561512fc-b4ba-4ac7-a946-e464c8f49f1b"
+microsoft.com.		3600	IN	TXT	"_zx2p8gpzv720db2aqmozy4jhwk2nl43"
+microsoft.com.		3600	IN	TXT	"airtable-verification=79a09e4a8013ff5737798ffb4ea88eee"
+microsoft.com.		3600	IN	TXT	"1password-site-verification=35ZTURTFFFDC5BW7GFQKRJ77QM"
+microsoft.com.		3600	IN	TXT	"d365mktkey=8fEQahTresJms7tZGxGFr94T1zDz36oCbUt1LJc99mox"
+microsoft.com.		3600	IN	TXT	"d365mktkey=heYmJ57sWrwMjCgIG1xRwTREJrQokUIDtBcNfGuxoWQx"
+microsoft.com.		3600	IN	TXT	"ms-domain-verification=d6545068-89f7-4432-b947-0b137e8a9fe3"
+microsoft.com.		3600	IN	TXT	"hcp-domain-verification=3ce174a8b9fba88909633ab13eb1d81ce0123454745d66e500052ed84b7248a1"
+microsoft.com.		3600	IN	TXT	"v=MCPv1; k=ecdsap384; p=As/XxnDWZFxFwHvRZj+HbG5/ImtAeabLkiOWu1h7wCJQFAR216E9HoYQ5Hy6o7StoQ=="
+microsoft.com.		3600	IN	TXT	"v=MCPv1; k=ecdsap384; p=AoHTKEi2W8L2P8cf9CoDicIxYiuttTkwtIeFOqYCewBGoRZiiF+9/92saUkIDERGAA=="
+microsoft.com.		3600	IN	TXT	"v=spf1 include:_spf-a.microsoft.com include:_spf-b.microsoft.com include:_spf-c.microsoft.com include:_spf-ssg-a.msft.net include:_spf1-meo.microsoft.com -all"
+microsoft.com.		3600	IN	TXT	"ms-domain-verification=65f91178-9dfb-41cd-929d-08d1a38ed607"
+microsoft.com.		3600	IN	TXT	"v=MCPv1; k=ecdsap384; p=Asc8WWov6gsmCCzn4CSrwRuJIh5SqvaitKz/LlTW+SD54lLC52wzcnWhlTI416p2vw=="
+microsoft.com.		3600	IN	TXT	"liveramp-site-verification=kxcV8fDH_FUNUZQEcAO6lwgim47f_hNLgMP4VG0PF_Q"
+microsoft.com.		3600	IN	TXT	"v=MCPv1; k=ecdsap384; p=AqXeTHJ/1FCYeuvJ8dc1B+X3uHaa7m2W0s31vzL4opnrJlSaBdtbWTY8Ti5WiZnu9Q=="
+microsoft.com.		3600	IN	TXT	"v=MCPv1; k=ecdsap384; p=An4mJIFLRys9h1EvjX18SJs5p1uEF5MHcs2JJLYPrI48C5Qt9FpaZEM0sQTV4JvNYw=="
+microsoft.com.		3600	IN	TXT	"v=MCPv1; k=ecdsap384; p=A/Mf6IKdZzcHfBvpiVz9rkdPTIcCP5IbRDdEkeP3PgXEXF3mNjorahOwaYlMINBF5A=="
+microsoft.com.		3600	IN	TXT	"v=MCPv1; k=ecdsap384; p=A8qndBCDJGtFF2+3v/IPIMmM0SaVcrJBoSue7rKob6sUeK7QGeFuWkrtvze3AiqUDA=="
+microsoft.com.		3600	IN	TXT	"zoom-domain-verification=ZOOM_verify_e97a3d385acb4c47b9b924609a280524"
+microsoft.com.		3600	IN	TXT	"anthropic-domain-verification-phksss=GZrrKDUR4klRLFCvxyOvqcNGE"
+microsoft.com.		3600	IN	TXT	"v=MCPv1; k=ecdsap384; p=Al9O7vaY4u02Vzh6c6i9ie3AFUHq9j3VK9rFROTJsCx5Rh0ailSEc3/k8fyCbjrHLQ=="
+microsoft.com.		3600	IN	TXT	"v=MCPv1; k=ecdsap384; p=Atv9t87le3AkxabGQAy75Wju8M3YATC1mPNp/3BQepwz5KS+4VwTtTq7ZSjHAPFXzw=="
+microsoft.com.		3600	IN	TXT	"v=MCPv1; k=ecdsap384; p=Azw9+u4M8RoH+bxJidKAZzGDmsPkzY1N4cO7rB/uC5x1RBoNfMyBlH/ott0lpo4pOQ=="
+
+;; Query time: 3237 msec
+;; SERVER: 192.168.100.2#53(192.168.100.2) (TCP)
+;; WHEN: Wed Aug 12 09:12:40 EDT 2026
+;; MSG SIZE  rcvd: 4890
+
+
+; <<>> DiG 9.20.23-1-Debian <<>> www.microsoft.com CNAME
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 39074
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; MBZ: 0x0005, udp: 1280
+;; QUESTION SECTION:
+;www.microsoft.com.		IN	CNAME
+
+;; ANSWER SECTION:
+www.microsoft.com.	5	IN	CNAME	www.microsoft.com-c-3.edgekey.net.
+
+;; Query time: 28 msec
+;; SERVER: 192.168.100.2#53(192.168.100.2) (UDP)
+;; WHEN: Wed Aug 12 09:12:45 EDT 2026
+;; MSG SIZE  rcvd: 93
+

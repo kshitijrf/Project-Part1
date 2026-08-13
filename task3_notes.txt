@@ -1,0 +1,19 @@
+Task 3 – Active Host Discovery
+
+Command Used:
+sudo nmap -sn 192.168.56.0/24 -T4 -oN ping_sweep.txt
+
+Flag Explanation:
+-sn : Performs host discovery only and skips port scanning.
+-T4 : Uses a faster timing template.
+-oN : Saves scan results in normal text format.
+
+Live Hosts Found:
+192.168.56.1
+192.168.56.10
+192.168.56.11
+192.168.56.12
+192.168.56.200
+
+PTES Justification:
+Host discovery is performed before port scanning to identify active systems and reduce unnecessary scan traffic. This activity belongs to the Intelligence Gathering phase of PTES.

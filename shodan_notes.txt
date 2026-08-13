@@ -1,0 +1,28 @@
+Query Used: product:Apache
+
+Finding 1:
+Public Apache web servers are visible on the Internet.
+
+Sensitivity:
+Medium
+
+Attacker Inference:
+An attacker may determine exposed web-server technologies and identify potentially vulnerable versions.
+
+Finding 2:
+Service banners may reveal software versions.
+
+Sensitivity:
+High
+
+Attacker Inference:
+Attackers can correlate version numbers with publicly disclosed CVEs.
+
+Finding 3:
+Open web services expose network information.
+
+Sensitivity:
+Low
+
+Attacker Inference:
+Attackers can identify reachable systems and services

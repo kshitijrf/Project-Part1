@@ -1,0 +1,21 @@
+ask 6 - Nessus Scan Summary
+
+Scanner:
+Nessus Essentials
+
+Target:
+192.168.56.11 (Metasploitable2)
+
+Vulnerability Summary:
+
+Critical: 9
+High: 5
+Medium: 22
+Low: 8
+Informational: 130
+
+Scan Status:
+Completed Successfully
+
+Note:
+Nessus Essentials does not permit exporting scan reports. Vulnerability details were manually documented in task6_vulnerabilities.txt and task6_false_positive.txt.

@@ -1,0 +1,20 @@
+# Nmap 7.99 scan initiated Wed Aug 12 09:57:21 2026 as: /usr/lib/nmap/nmap -sS -p1-1024 -oN syn_scan_meta.txt 192.168.56.11
+Nmap scan report for 192.168.56.11
+Host is up (0.0028s latency).
+Not shown: 1012 closed tcp ports (reset)
+PORT    STATE SERVICE
+21/tcp  open  ftp
+22/tcp  open  ssh
+23/tcp  open  telnet
+25/tcp  open  smtp
+53/tcp  open  domain
+80/tcp  open  http
+111/tcp open  rpcbind
+139/tcp open  netbios-ssn
+445/tcp open  microsoft-ds
+512/tcp open  exec
+513/tcp open  login
+514/tcp open  shell
+MAC Address: 00:0C:29:FA:DD:2A (VMware)
+
+# Nmap done at Wed Aug 12 09:57:24 2026 -- 1 IP address (1 host up) scanned in 3.21 seconds

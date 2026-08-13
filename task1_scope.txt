@@ -1,0 +1,41 @@
+# Pre-Engagement Scope Document
+
+## Lab Setup
+
+| VM Name | Purpose |
+|----------|----------|
+| Kali Linux | Scanning Platform |
+| Metasploitable2 | Vulnerable Target |
+| Windows 11 | Additional Target |
+
+## Target Scope
+
+192.168.56.0/24
+
+## In-Scope Activities
+
+- Passive OSINT
+- Active Host Discovery
+- Port Scanning
+- DNS Enumeration
+- Automated Vulnerability Scanning
+
+## Out-of-Scope Activities
+
+- Exploitation
+- Post-Exploitation
+- Privilege Escalation
+- Denial of Service Attacks
+- Any activity outside 192.168.56.0/24
+
+## Rules of Engagement
+
+- Testing limited to 192.168.56.0/24
+- Scanning allowed during lab hours
+- No intentional disruption of services
+- Moderate scan rate to avoid instability
+
+## Contact Point
+
+Authorised Tester: Kshitij Srivastava
+

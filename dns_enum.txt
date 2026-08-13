@@ -1,0 +1,125 @@
+
+; <<>> DiG 9.20.26-1-Debian <<>> ANY lab.local @192.168.56.12
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 4969
+;; flags: qr aa rd ra; QUERY: 1, ANSWER: 4, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 21e02826141cbd7c010000006a7c88ebcdb0563b55bc18d7 (good)
+;; QUESTION SECTION:
+;lab.local.			IN	ANY
+
+;; ANSWER SECTION:
+lab.local.		604800	IN	TXT	"Cybersecurity Lab DNS Server"
+lab.local.		604800	IN	SOA	ns1.lab.local. admin.lab.local. 2 604800 86400 2419200 604800
+lab.local.		604800	IN	NS	ns1.lab.local.
+lab.local.		604800	IN	MX	10 mail.lab.local.
+
+;; Query time: 0 msec
+;; SERVER: 192.168.56.12#53(192.168.56.12) (TCP)
+;; WHEN: Wed Aug 12 10:53:31 EDT 2026
+;; MSG SIZE  rcvd: 188
+
+
+; <<>> DiG 9.20.26-1-Debian <<>> MX lab.local @192.168.56.12
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 27594
+;; flags: qr aa rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: a55b9178b54fef1f010000006a7c893815b95d2b4a9d0182 (good)
+;; QUESTION SECTION:
+;lab.local.			IN	MX
+
+;; ANSWER SECTION:
+lab.local.		604800	IN	MX	10 mail.lab.local.
+
+;; ADDITIONAL SECTION:
+mail.lab.local.		604800	IN	A	192.168.56.12
+
+;; Query time: 0 msec
+;; SERVER: 192.168.56.12#53(192.168.56.12) (UDP)
+;; WHEN: Wed Aug 12 10:54:48 EDT 2026
+;; MSG SIZE  rcvd: 103
+
+
+; <<>> DiG 9.20.26-1-Debian <<>> NS lab.local @192.168.56.12
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 20801
+;; flags: qr aa rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 773b894476290c5b010000006a7c899b66bc2729575eae94 (good)
+;; QUESTION SECTION:
+;lab.local.			IN	NS
+
+;; ANSWER SECTION:
+lab.local.		604800	IN	NS	ns1.lab.local.
+
+;; ADDITIONAL SECTION:
+ns1.lab.local.		604800	IN	A	192.168.56.12
+
+;; Query time: 0 msec
+;; SERVER: 192.168.56.12#53(192.168.56.12) (UDP)
+;; WHEN: Wed Aug 12 10:56:27 EDT 2026
+;; MSG SIZE  rcvd: 100
+
+
+; <<>> DiG 9.20.26-1-Debian <<>> TXT lab.local @192.168.56.12
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 43164
+;; flags: qr aa rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 98594fde8629bf0d010000006a7c89a90128f1f16a18671a (good)
+;; QUESTION SECTION:
+;lab.local.			IN	TXT
+
+;; ANSWER SECTION:
+lab.local.		604800	IN	TXT	"Cybersecurity Lab DNS Server"
+
+;; Query time: 0 msec
+;; SERVER: 192.168.56.12#53(192.168.56.12) (UDP)
+;; WHEN: Wed Aug 12 10:56:41 EDT 2026
+;; MSG SIZE  rcvd: 107
+
+
+; <<>> DiG 9.20.26-1-Debian <<>> ftp.lab.local @192.168.56.12
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 54302
+;; flags: qr aa rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 6b17fcfa4faae8be010000006a7c89b68f9ecfeff553d801 (good)
+;; QUESTION SECTION:
+;ftp.lab.local.			IN	A
+
+;; ANSWER SECTION:
+ftp.lab.local.		604800	IN	CNAME	www.lab.local.
+www.lab.local.		604800	IN	A	192.168.56.12
+
+;; Query time: 0 msec
+;; SERVER: 192.168.56.12#53(192.168.56.12) (UDP)
+;; WHEN: Wed Aug 12 10:56:54 EDT 2026
+;; MSG SIZE  rcvd: 104
+

@@ -1,0 +1,18 @@
+ask 5 – DNS Enumeration
+
+DNS Server Software:
+BIND9
+
+Lab Domain:
+lab.local
+
+Required DNS Records:
+A
+MX
+NS
+TXT
+CNAME
+
+Additional Requirements:
+AXFR Zone Transfer
+Reverse DNS Lookup

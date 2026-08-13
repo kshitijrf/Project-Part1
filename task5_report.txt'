@@ -1,0 +1,24 @@
+Task 5 – DNS Enumeration
+
+DNS Server:
+BIND9
+
+Domain:
+lab.local
+
+Records Configured:
+A Record
+MX Record
+NS Record
+TXT Record
+CNAME Record
+
+Zone Transfer:
+AXFR enabled for testing purposes.
+
+Security Impact of AXFR:
+If zone transfers are allowed, an attacker can obtain all DNS records in the zone and map the environment more easily.
+
+Additional Enumeration Technique:
+Reverse DNS lookup performed using:
+dig -x 192.168.56.12

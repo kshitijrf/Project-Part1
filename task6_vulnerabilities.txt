@@ -1,0 +1,125 @@
+inding 1
+
+Vulnerability Name:
+Apache Tomcat AJP Connector Request Injection (Ghostcat)
+
+Host:
+192.168.56.11
+
+Severity:
+Critical
+
+CVSS Score:
+9.8
+
+CVE:
+CVE-2020-1938
+
+Description:
+A file read/inclusion vulnerability exists in the Tomcat AJP connector. A remote unauthenticated attacker may read web application files and, in certain configurations, achieve remote code execution.
+
+Impact:
+An attacker may gain unauthorized access to application resources and potentially execute malicious code on the server.
+
+Remediation:
+Upgrade Apache Tomcat to a patched version and configure the AJP connector to require authorization.
+
+Reference:
+CVE-2020-1938
+Kshitij says Finding 1 Vulnerability Name: Apache Tomcat AJP Connector Request Injection (Ghostcat) Host: 192.168.56.11 Severity: Critical CVSS Score: 9.8 CVE: CVE-2020-1938 Description: A file read/inclusion vulnerability exists in the Tomcat AJP connector. A remote unauthenticated attacker may read web application files and, in certain configurations, achieve remote code execution. Impact: An attacker may gain unauthorized access to application resources and potentially execute malicious code on the server. Remediation: Upgrade Apache Tomcat to a patched version and configure the AJP connector to require authorization. Reference: CVE-2020-1938
+
+Finding 2
+
+Vulnerability Name:
+Samba Badlock Vulnerability
+
+Host:
+192.168.56.11
+
+Port:
+445/tcp
+
+Severity:
+High
+
+CVE:
+CVE-2016-2118
+
+CVSS Score:
+7.5
+
+Description:
+The Samba CIFS/SMB service is affected by the Badlock vulnerability. An attacker positioned between a client and server may force a downgrade of authentication security and interfere with authentication exchanges.
+
+Impact:
+An attacker could tamper with authentication traffic and potentially gain unauthorized access to network resources.
+
+Remediation:
+Upgrade Samba to version 4.2.11, 4.3.8, 4.4.2 or later.
+
+Affected Service:
+SMB (Samba)
+
+
+Finding 3
+
+Vulnerability Name:
+NFS Shares World Readable
+
+Host:
+192.168.56.11
+
+Port:
+2049/tcp
+
+Severity:
+High
+
+CVSS Score:
+7.5
+
+Description:
+The NFS server is exporting one or more shares without restricting access based on hostname, IP address, or IP range.
+
+Impact:
+Unauthorized users may access sensitive files and data exposed through NFS shares.
+
+Remediation:
+Configure NFS exports with appropriate access restrictions and limit access to trusted hosts only.
+
+Affected Service:
+NFS (Network File System)
+
+
+
+Task 6 - False Positive Analysis
+
+Finding:
+SSL Version 2 and 3 Protocol Detection
+
+Severity:
+Critical
+
+Host:
+192.168.56.11
+
+Description:
+Nessus reported that the target accepts SSL 2.0 and SSL 3.0 connections, which are considered insecure due to multiple cryptographic weaknesses.
+
+Reason for False Positive Classification:
+Although the scanner reported the vulnerability, further verification is required to confirm that the service actually negotiates SSL 2.0 or SSL 3.0 during a real connection. Automated scanners occasionally report legacy protocol support based on service responses that may not accurately represent the final negotiated protocol.
+
+Verification Method:
+Manual validation should be performed using tools such as:
+
+nmap --script ssl-enum-ciphers <target>
+
+or
+
+openssl s_client
+
+Conclusion:
+This finding has been selected as the false-positive analysis example. Additional manual validation would be required before treating the issue as a confirmed vulnerability
+
+
+

@@ -1,0 +1,17 @@
+Task 4 – Port Scanning and Service Enumeration Results
+
+Host: 192.168.56.11 (Metasploitable2)
+
+Host            Port   State   Service         Version                         OS
+192.168.56.11   21     Open    FTP             vsftpd 2.3.4                    Linux 2.6.x
+192.168.56.11   22     Open    SSH             OpenSSH 4.7p1 Debian 8ubuntu1   Linux 2.6.x
+192.168.56.11   23     Open    Telnet          Linux telnetd                   Linux 2.6.x
+192.168.56.11   25     Open    SMTP            Postfix smtpd                   Linux 2.6.x
+192.168.56.11   53     Open    DNS             ISC BIND 9.4.2                 Linux 2.6.x
+192.168.56.11   80     Open    HTTP            Apache 2.2.8                   Linux 2.6.x
+192.168.56.11   111    Open    RPCBind         2 (RPC #100000)                Linux 2.6.x
+192.168.56.11   139    Open    NetBIOS-SSN     Samba 3.x - 4.x                Linux 2.6.x
+192.168.56.11   445    Open    Microsoft-DS    Samba 3.x - 4.x                Linux 2.6.x
+192.168.56.11   3306   Open    MySQL           MySQL 5.0.51a                  Linux 2.6.x
+192.168.56.11   5432   Open    PostgreSQL      PostgreSQL 8.3                 Linux 2.6.x
+192.168.56.11   8180   Open    HTTP            Apache Tomcat/Coyote JSP 1.1   Linux 2.6.x

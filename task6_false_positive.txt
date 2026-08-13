@@ -1,0 +1,29 @@
+
+
+Task 6 - False Positive Analysis
+
+Finding:
+SSL Version 2 and 3 Protocol Detection
+
+Severity:
+Critical
+
+Host:
+192.168.56.11
+
+Description:
+Nessus reported that the target accepts SSL 2.0 and SSL 3.0 connections.
+
+Reason for False Positive Classification:
+Automated scanners may occasionally report legacy SSL protocol support that requires manual validation before being confirmed. Additional testing is needed to verify whether the service actually negotiates SSL 2.0 or SSL 3.0 during a real connection.
+
+Verification Method:
+nmap --script ssl-enum-ciphers <target>
+
+or
+
+openssl s_client
+
+Conclusion:
+This finding was selected as the false-positive analysis example. Manual verification would be required before treating it as a confirmed vulnerability.
+Kshitij says Task 6 - False Positive Analysis Finding: SSL Version 2 and 3 Protocol Detection Severity: Critical Host: 192.168.56.11 Description: Nessus reported that the target accepts SSL 2.0 and SSL 3.0 connections. Reason for False Positive Classification: Automated scanners may occasionally report legacy SSL protocol support that requires manual validation before being confirmed. Additional testing is needed to verify whether the service actually negotiates SSL 2.0 or SSL 3.0 during a real connection. Verification Method: nmap --script ssl-enum-ciphers or openssl s_client Conclusion: This finding was selected as the false-positive analysis example. Manual verification would be required before treating it as a confirmed vulnerability.
